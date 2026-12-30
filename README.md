@@ -42,6 +42,10 @@ npx serve .
 | `index.html` | the page |
 | `java/` | scripts |
 
+## Design credit
+
+Practice rebuild of the Ponisha website. The original design, name and brand belong to **Ponisha**.
+
 ## Author
 
 Soheil Sohrabi, web designer and developer in Coventry, UK: [soheilsohrabi.com](https://soheilsohrabi.com)
